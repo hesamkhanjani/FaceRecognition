@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FaceRecognition.Api/FaceRecognition.Api.csproj" />
+    <Project Path="src/FaceRecognition.Application/FaceRecognition.Application.csproj" />
+    <Project Path="src/FaceRecognition.Domain/FaceRecognition.Domain.csproj" />
+    <Project Path="src/FaceRecognition.Infrastructure/FaceRecognition.Infrastructure.csproj" />
+  </Folder>
+</Solution>
